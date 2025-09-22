@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/stylesheet/home.css">
+    <title>Update task</title>
+
+</head>
+<body>
+
+   <div class="parent">
+
+   
+    <div class="main">
+
+   
+        <h1 class="heading">Update Task</h1>
+
+        <div class="contain">
+
+             <form action="/api/tasks/update/<%= id %>" method="post">
+                <input type="text" name="update" id="task" placeholder="Enter the update task task">
+                <button class="btn">Update Task</button>
+             </form>
+
+        </div>
+
+         </div>
+
+          </div>
+
+    
+</body>
+</html>
